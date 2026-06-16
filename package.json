@@ -27,16 +27,16 @@
     "@storybook/addon-onboarding": "^8.3.4",
     "@storybook/blocks": "^8.3.4",
     "@storybook/react": "^8.3.4",
-    "@storybook/react-vite": "^8.3.4",
+    "@storybook/react-vite": "^10.4.5",
     "@storybook/test": "^8.3.4",
     "@types/react": "^18.3.5",
     "@types/react-dom": "^18.3.0",
     "@typescript-eslint/eslint-plugin": "^8.0.1",
     "@typescript-eslint/parser": "^8.0.1",
-    "@vitejs/plugin-react": "^4.3.1",
+    "@vitejs/plugin-react": "^6.0.2",
     "eslint": "^9.9.0",
     "storybook": "^8.3.4",
     "typescript": "^5.5.3",
-    "vite": "^8.0.7"
+    "vite": "^8.0.16"
   }
 }
